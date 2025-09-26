@@ -1,2 +1,2 @@
-# special-fishstick
+demo
 Malipo slider
