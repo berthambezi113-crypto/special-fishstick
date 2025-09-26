@@ -252,9 +252,7 @@
     slides.addEventListener("scroll", () => {
       const index = Math.round(slides.scrollLeft / slides.clientWidth);
       updateDots(index);
-    });
-
-    // Optional: Auto slide every 4 seconds on mobile devices
+    });
     setInterval(() => {
       if (window.innerWidth < 768) {
         const index = Math.round(slides.scrollLeft / slides.clientWidth);
